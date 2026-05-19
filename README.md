@@ -24,3 +24,4 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, SciPy
 ## Files
 - churn_analysis.py — Full analysis code
 - churn_analysis.png — EDA visualizations
+- ![Churn Analysis](churn_analysis.png)
